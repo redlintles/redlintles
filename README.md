@@ -5,13 +5,14 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=redlintles" alt="redlintles" /></a> </p>
 
-- 🔭 I’m currently working on [Advanced Text Processor](https://github.com/Redlintles/advanced-text-processor)
+- 🔭 I’m currently working on [Textforge](https://github.com/Redlintles/advanced-text-processor)
 
 - 🌱 I’m currently learning **Rust, Android**
 
 - 👯 I’m looking to collaborate on [Linux](https://github.com/torvalds/linux)
+- I'm a contributor of the project [GNS3 GUI](https://github.com/GNS3/gns3-gui)
 
-- 🤝 I’m looking for help with [Advanced Text Processor](https://github.com/Redlintles/advanced-text-processor)
+- 🤝 I’m looking for help with [Textforge](https://github.com/Redlintles/advanced-text-processor)
 
 - 📝 I regularly post tutorials on [https://www.youtube.com/channel/UCjGNk-HYXnyKbH9jmP9A9uA](https://www.youtube.com/channel/UCjGNk-HYXnyKbH9jmP9A9uA)
 
